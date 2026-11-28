@@ -8980,3 +8980,11 @@
 |Visit record updated|**97617**|MothPlant|RED|[417304426](https://www.inaturalist.org/observations/417304426)|
 |Visit record updated|**97623**|MothPlant|RED|[417333186](https://www.inaturalist.org/observations/417333186)|
 |New weed|**97630**|MothPlant|RED|[417381096](https://www.inaturalist.org/observations/417381096)|
+---
+
+# Run [20175](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/2c522e457d64a39de0872ed2d620dc5bc66da3b4/checks/46193935519)
+2026-11-29 10:55
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|New weed|**97631**|BananaPassionfruit|RED|[417500070](https://www.inaturalist.org/observations/417500070)|
