@@ -9026,3 +9026,12 @@
 |Visit record updated|**97635**|BananaPassionfruit|RED|[417555137](https://www.inaturalist.org/observations/417555137)|
 |Visit record updated|**97642**|BlueMorningGlory|RED|[417583358](https://www.inaturalist.org/observations/417583358)|
 |Weed record updated, Visit record updated|**78170**|MothPlant|RED|[255037743](https://www.inaturalist.org/observations/255037743)|
+---
+
+# Run [20179](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/7d8bf8a6dba0cfa22381529951c44704fb8fa552/checks/46344124063)
+2026-11-30 15:59
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|New weed|**97660**|OldMansBeard|RED|[417749877](https://www.inaturalist.org/observations/417749877)|
+|New weed|**97661**|BlueMorningGlory|RED|[417760757](https://www.inaturalist.org/observations/417760757)|
