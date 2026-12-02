@@ -9078,3 +9078,34 @@
 |New weed|**97691**|MothPlant|RED|[418114522](https://www.inaturalist.org/observations/418114522)|
 |New weed|**97692**|OTHER|RED|[416775915](https://www.inaturalist.org/observations/416775915)|
 |New weed|**97693**|GiantReed|RED|[418024877](https://www.inaturalist.org/observations/418024877)|
+---
+
+# Run [20183](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/54ca3e6e35ad179955f4088a17d3afcf778f44a1/checks/46981421301)
+2026-12-03 11:07
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|Weed record updated, Visit record added|**57408**|OldMansBeard|GREEN|[44312605](https://www.inaturalist.org/observations/44312605)|
+|Weed record updated, Visit record added|**57409**|OldMansBeard|YELLOW|[44320619](https://www.inaturalist.org/observations/44320619)|
+|Weed record updated, Visit record added|**58254**|OldMansBeard|YELLOW|[107916184](https://www.inaturalist.org/observations/107916184)|
+|Weed record updated, Visit record updated|**89197**|OldMansBeard|RED|[331273254](https://www.inaturalist.org/observations/331273254)|
+|Weed record updated, Visit record updated|**90125**|OldMansBeard|RED|[334462526](https://www.inaturalist.org/observations/334462526)|
+|Weed record updated, Visit record updated|**93916**|OldMansBeard|RED|[357064314](https://www.inaturalist.org/observations/357064314)|
+|Weed record updated, Visit record updated|**94383**|OldMansBeard|RED|[361624864](https://www.inaturalist.org/observations/361624864)|
+|Weed record updated, Visit record updated|**94517**|OldMansBeard|RED|[363565702](https://www.inaturalist.org/observations/363565702)|
+|Weed record updated, Visit record updated|**94533**|OldMansBeard|RED|[363889324](https://www.inaturalist.org/observations/363889324)|
+|Weed record updated, Visit record updated|**94847**|OldMansBeard|RED|[367956258](https://www.inaturalist.org/observations/367956258)|
+|Weed record updated, Visit record updated|**94848**|OldMansBeard|RED|[367956402](https://www.inaturalist.org/observations/367956402)|
+|Weed record updated, Visit record updated|**94874**|OldMansBeard|RED|[368563516](https://www.inaturalist.org/observations/368563516)|
+|Weed record updated, Visit record updated|**95098**|OldMansBeard|RED|[371719681](https://www.inaturalist.org/observations/371719681)|
+|Weed record updated, Visit record updated|**95272**|OldMansBeard|RED|[373162959](https://www.inaturalist.org/observations/373162959)|
+|Weed record updated, Visit record updated|**97680**|OldMansBeard|RED|[418018663](https://www.inaturalist.org/observations/418018663)|
+|New weed|**97723**|OldMansBeard|RED|[418278408](https://www.inaturalist.org/observations/418278408)|
+|Weed record updated, Visit record updated|**96215**|BananaPassionfruit|RED|[382437725](https://www.inaturalist.org/observations/382437725)|
+|Visit record updated|**97267**|BananaPassionfruit|RED|[413878830](https://www.inaturalist.org/observations/413878830)|
+|New weed|**97724**|BlueMorningGlory|RED|[418194835](https://www.inaturalist.org/observations/418194835)|
+|New weed|**97725**|BlueMorningGlory|RED|[418194850](https://www.inaturalist.org/observations/418194850)|
+|New weed|**97726**|BlueMorningGlory|RED|[418194868](https://www.inaturalist.org/observations/418194868)|
+|New weed|**97727**|BananaPassionfruit|RED|[418196125](https://www.inaturalist.org/observations/418196125)|
+|New weed|**97728**|MothPlant|RED|[418194857](https://www.inaturalist.org/observations/418194857)|
+|New weed|**97729**|MothPlant|RED|[418313961](https://www.inaturalist.org/observations/418313961)|
