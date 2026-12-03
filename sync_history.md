@@ -9109,3 +9109,27 @@
 |New weed|**97727**|BananaPassionfruit|RED|[418196125](https://www.inaturalist.org/observations/418196125)|
 |New weed|**97728**|MothPlant|RED|[418194857](https://www.inaturalist.org/observations/418194857)|
 |New weed|**97729**|MothPlant|RED|[418313961](https://www.inaturalist.org/observations/418313961)|
+---
+
+# Run [20184](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/0086e2349a04038100329423452399169996c805/checks/47211046777)
+2026-12-04 10:51
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|Visit record updated|**97723**|OldMansBeard|RED|[418278408](https://www.inaturalist.org/observations/418278408)|
+|New weed|**97760**|OldMansBeard|RED|[418355497](https://www.inaturalist.org/observations/418355497)|
+|New weed|**97761**|OldMansBeard|RED|[418355718](https://www.inaturalist.org/observations/418355718)|
+|New weed|**97762**|OldMansBeard|RED|[418355933](https://www.inaturalist.org/observations/418355933)|
+|Weed record updated, Visit record updated|**72519**|BluePassionFlower|RED|[34561813](https://www.inaturalist.org/observations/34561813)|
+|Visit record updated|**73436**|BananaPassionfruit|RED|[173315023](https://www.inaturalist.org/observations/173315023)|
+|Visit record updated|**73470**|BananaPassionfruit|RED|[183007513](https://www.inaturalist.org/observations/183007513)|
+|New weed|**97763**|BananaPassionfruit|RED|[418353994](https://www.inaturalist.org/observations/418353994)|
+|New weed|**97764**|BananaPassionfruit|RED|[418376037](https://www.inaturalist.org/observations/418376037)|
+|New weed|**97765**|BananaPassionfruit|RED|[418467383](https://www.inaturalist.org/observations/418467383)|
+|New weed|**97766**|BananaPassionfruit|RED|[418468279](https://www.inaturalist.org/observations/418468279)|
+|New weed|**97767**|WoollyNightshade|RED|[418385792](https://www.inaturalist.org/observations/418385792)|
+|Visit record updated|**97729**|MothPlant|RED|[418313961](https://www.inaturalist.org/observations/418313961)|
+|New weed|**97768**|MothPlant|RED|[418340520](https://www.inaturalist.org/observations/418340520)|
+|New weed|**97769**|MothPlant|RED|[418355347](https://www.inaturalist.org/observations/418355347)|
+|New weed|**97770**|MothPlant|RED|[418355647](https://www.inaturalist.org/observations/418355647)|
+|New weed|**97771**|MothPlant|RED|[418381188](https://www.inaturalist.org/observations/418381188)|
