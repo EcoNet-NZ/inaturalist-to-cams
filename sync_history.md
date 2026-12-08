@@ -9271,3 +9271,16 @@
 |New weed|**97932**|BluePassionFlower|RED|[419210402](https://www.inaturalist.org/observations/419210402)|
 |New weed|**97933**|BananaPassionfruit|RED|[419225289](https://www.inaturalist.org/observations/419225289)|
 |New weed|**97934**|BananaPassionfruit|RED|[419231052](https://www.inaturalist.org/observations/419231052)|
+---
+
+# Run [20197](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/e486f34d1e7cc618159b6257af809d75e82e1158/checks/48159322669)
+2026-12-09 09:56
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|New weed|**97935**|OldMansBeard|RED|[419243348](https://www.inaturalist.org/observations/419243348)|
+|New weed|**97936**|OldMansBeard|RED|[419303531](https://www.inaturalist.org/observations/419303531)|
+|New weed|**97937**|BananaPassionfruit|RED|[419245068](https://www.inaturalist.org/observations/419245068)|
+|New weed|**97938**|CathedralBells|RED|[419303450](https://www.inaturalist.org/observations/419303450)|
+|Weed record updated, Visit record added|**88551**|Rhamnus|YELLOW|[328824096](https://www.inaturalist.org/observations/328824096)|
+|Weed record updated, Visit record added|**88553**|JapaneseHoneysuckle|YELLOW|[328825156](https://www.inaturalist.org/observations/328825156)|
