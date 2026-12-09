@@ -9330,3 +9330,14 @@
 |----------|---------|-------|------|--------------|
 |New weed|**97951**|BluePassionFlower|RED|[419379632](https://www.inaturalist.org/observations/419379632)|
 |New weed|**97952**|MothPlant|RED|[419372408](https://www.inaturalist.org/observations/419372408)|
+---
+
+# Run [20200](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/3b246186825be7ce51749788c33e1cfe7f1414da/checks/48412872717)
+2026-12-10 10:47
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|Visit record updated|**97929**|OldMansBeard|RED|[419238673](https://www.inaturalist.org/observations/419238673)|
+|Visit record updated|**97932**|BluePassionFlower|RED|[419210402](https://www.inaturalist.org/observations/419210402)|
+|Visit record updated|**97951**|BluePassionFlower|RED|[419379632](https://www.inaturalist.org/observations/419379632)|
+|Visit record updated|**97950**|MothPlant|RED|[419337562](https://www.inaturalist.org/observations/419337562)|
