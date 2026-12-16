@@ -9499,3 +9499,25 @@
 |Visit record updated|**98213**|MothPlant|RED|[420284039](https://www.inaturalist.org/observations/420284039)|
 |Visit record updated|**98214**|MothPlant|RED|[420284077](https://www.inaturalist.org/observations/420284077)|
 |New weed|**98236**|MothPlant|RED|[420408919](https://www.inaturalist.org/observations/420408919)|
+---
+
+# Run [20210](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/cf828cf26f9237b44341a0efc6c4c363e39e1302/checks/49801358116)
+2026-12-17 01:55
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|Weed record updated, Visit record added|**97046**|OldMansBeard|YELLOW|[411847401](https://www.inaturalist.org/observations/411847401)|
+|Visit record updated|**98209**|OldMansBeard|RED|[420221484](https://www.inaturalist.org/observations/420221484)|
+|New weed|**98269**|OldMansBeard|RED|[420427704](https://www.inaturalist.org/observations/420427704)|
+|New weed|**98270**|OldMansBeard|RED|[420446440](https://www.inaturalist.org/observations/420446440)|
+|New weed|**98271**|OldMansBeard|RED|[420446857](https://www.inaturalist.org/observations/420446857)|
+|New weed|**98272**|OldMansBeard|RED|[420450198](https://www.inaturalist.org/observations/420450198)|
+|Visit record updated|**98069**|BananaPassionfruit|RED|[419735250](https://www.inaturalist.org/observations/419735250)|
+|New weed|**98273**|BlueMorningGlory|RED|[420436621](https://www.inaturalist.org/observations/420436621)|
+|Visit record updated|**98235**|WoollyNightshade|RED|[420293156](https://www.inaturalist.org/observations/420293156)|
+|Weed record updated, Visit record updated|**62742**|MothPlant|RED|[14630095](https://www.inaturalist.org/observations/14630095)|
+|Visit record updated|**98236**|MothPlant|RED|[420408919](https://www.inaturalist.org/observations/420408919)|
+|New weed|**98274**|MothPlant|RED|[420438112](https://www.inaturalist.org/observations/420438112)|
+|New weed|**98275**|MothPlant|RED|[420438541](https://www.inaturalist.org/observations/420438541)|
+|Weed record updated, Visit record updated|**85384**|OTHER|RED|[155087639](https://www.inaturalist.org/observations/155087639)|
+|New weed|**98276**|QueenOfTheNight|RED|[420366545](https://www.inaturalist.org/observations/420366545)|
