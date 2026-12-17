@@ -9563,3 +9563,12 @@
 |----------|---------|-------|------|--------------|
 |Visit record updated|**98154**|BananaPassionfruit|RED|[420147610](https://www.inaturalist.org/observations/420147610)|
 |New weed|**98292**|BananaPassionfruit|RED|[420603948](https://www.inaturalist.org/observations/420603948)|
+---
+
+# Run [20215](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/151a3d6a1b35ad3d12f51b30a7de14d4fbbb9ee5/checks/50162342924)
+2026-12-18 10:31
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|New weed|**98293**|CathedralBells|RED|[420657415](https://www.inaturalist.org/observations/420657415)|
+|New weed|**98294**|MothPlant|RED|[420643048](https://www.inaturalist.org/observations/420643048)|
