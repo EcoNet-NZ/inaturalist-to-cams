@@ -9572,3 +9572,21 @@
 |----------|---------|-------|------|--------------|
 |New weed|**98293**|CathedralBells|RED|[420657415](https://www.inaturalist.org/observations/420657415)|
 |New weed|**98294**|MothPlant|RED|[420643048](https://www.inaturalist.org/observations/420643048)|
+---
+
+# Run [20216](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/632294fa3b6c31e7b8bb167e1e5226cfb59f6aab/checks/50197407235)
+2026-12-18 14:01
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|Weed record updated, Visit record added|**57256**|OldMansBeard|YELLOW|[24709689](https://www.inaturalist.org/observations/24709689)|
+|Weed record updated, Visit record added|**57686**|OldMansBeard|YELLOW|[71117116](https://www.inaturalist.org/observations/71117116)|
+|Weed record updated, Visit record added|**58300**|OldMansBeard|YELLOW|[108401696](https://www.inaturalist.org/observations/108401696)|
+|Weed record updated, Visit record added|**58905**|OldMansBeard|YELLOW|[147163928](https://www.inaturalist.org/observations/147163928)|
+|Weed record updated, Visit record added|**77055**|OldMansBeard|YELLOW|[248031872](https://www.inaturalist.org/observations/248031872)|
+|Weed record updated, Visit record added|**77056**|OldMansBeard|GREEN|[248032051](https://www.inaturalist.org/observations/248032051)|
+|Weed record updated, Visit record added|**97527**|OldMansBeard|YELLOW|[416647247](https://www.inaturalist.org/observations/416647247)|
+|Weed record updated, Visit record added|**97528**|OldMansBeard|GRAY|[416647784](https://www.inaturalist.org/observations/416647784)|
+|New weed|**98298**|OldMansBeard|RED|[420660456](https://www.inaturalist.org/observations/420660456)|
+|New weed|**98299**|OldMansBeard|RED|[420674491](https://www.inaturalist.org/observations/420674491)|
+|New weed|**98300**|OldMansBeard|RED|[420674705](https://www.inaturalist.org/observations/420674705)|
