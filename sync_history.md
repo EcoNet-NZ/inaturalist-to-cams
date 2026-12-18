@@ -9590,3 +9590,17 @@
 |New weed|**98298**|OldMansBeard|RED|[420660456](https://www.inaturalist.org/observations/420660456)|
 |New weed|**98299**|OldMansBeard|RED|[420674491](https://www.inaturalist.org/observations/420674491)|
 |New weed|**98300**|OldMansBeard|RED|[420674705](https://www.inaturalist.org/observations/420674705)|
+---
+
+# Run [20217](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/40a081acea9908d7b6dbee0d00e31897fda2ceaa/checks/50247011200)
+2026-12-18 20:19
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|Weed record updated, Visit record added|**58166**|OldMansBeard|YELLOW|[106526171](https://www.inaturalist.org/observations/106526171)|
+|Weed record updated, Visit record added|**58370**|OldMansBeard|YELLOW|[110157904](https://www.inaturalist.org/observations/110157904)|
+|New weed|**98313**|OldMansBeard|RED|[420690268](https://www.inaturalist.org/observations/420690268)|
+|New weed|**98314**|OldMansBeard|RED|[420690457](https://www.inaturalist.org/observations/420690457)|
+|New weed|**98315**|OldMansBeard|RED|[420705501](https://www.inaturalist.org/observations/420705501)|
+|New weed|**98316**|MothPlant|RED|[420688514](https://www.inaturalist.org/observations/420688514)|
+|New weed|**98317**|MothPlant|RED|[420692686](https://www.inaturalist.org/observations/420692686)|
