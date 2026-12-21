@@ -9765,3 +9765,14 @@
 |Visit record updated|**98397**|WoollyNightshade|RED|[421121159](https://www.inaturalist.org/observations/421121159)|
 |New weed|**98412**|WoollyNightshade|RED|[421138522](https://www.inaturalist.org/observations/421138522)|
 |Visit record updated|**98399**|MothPlant|RED|[421110202](https://www.inaturalist.org/observations/421110202)|
+---
+
+# Run [20233](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/3bbc8908c2997ff0529985c94e88057439998ab5/checks/50866953333)
+2026-12-22 07:15
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|New weed|**98413**|BananaPassionfruit|RED|[418855158](https://www.inaturalist.org/observations/418855158)|
+|Visit record updated|**98009**|BananaPassionfruit|RED|[419510614](https://www.inaturalist.org/observations/419510614)|
+|New weed|**98414**|BananaPassionfruit|RED|[421203246](https://www.inaturalist.org/observations/421203246)|
+|Visit record updated|**98388**|MothPlant|RED|[421069720](https://www.inaturalist.org/observations/421069720)|
