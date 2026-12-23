@@ -9893,3 +9893,12 @@
 |New weed|**98476**|BlueMorningGlory|RED|[421438083](https://www.inaturalist.org/observations/421438083)|
 |New weed|**98477**|MothPlant|RED|[421431778](https://www.inaturalist.org/observations/421431778)|
 |New weed|**98478**|Tradescantia|RED|[421442050](https://www.inaturalist.org/observations/421442050)|
+---
+
+# Run [20240](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/3404b7ab27064f547253aeddae9bb1e80f704b51/checks/51375912230)
+2026-12-24 05:02
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|Visit record updated|**98471**|OldMansBeard|RED|[421415120](https://www.inaturalist.org/observations/421415120)|
+|Visit record updated|**98478**|Tradescantia|RED|[421442050](https://www.inaturalist.org/observations/421442050)|
