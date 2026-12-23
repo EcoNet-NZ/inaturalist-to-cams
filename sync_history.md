@@ -9902,3 +9902,13 @@
 |----------|---------|-------|------|--------------|
 |Visit record updated|**98471**|OldMansBeard|RED|[421415120](https://www.inaturalist.org/observations/421415120)|
 |Visit record updated|**98478**|Tradescantia|RED|[421442050](https://www.inaturalist.org/observations/421442050)|
+---
+
+# Run [20241](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/454836044d0169e13bc312a02fc65c93dc922769/checks/51444030494)
+2026-12-24 10:38
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|New weed|**98487**|BluePassionFlower|RED|[421234898](https://www.inaturalist.org/observations/421234898)|
+|New weed|**98488**|WoollyNightshade|RED|[421502527](https://www.inaturalist.org/observations/421502527)|
+|New weed|**98489**|WoollyNightshade|RED|[421502528](https://www.inaturalist.org/observations/421502528)|
