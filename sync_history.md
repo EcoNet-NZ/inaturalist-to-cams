@@ -9945,3 +9945,11 @@
 |Sync Event|Object Id|Species|Status|iNaturalist Id|
 |----------|---------|-------|------|--------------|
 |Visit record updated|**98502**|BluePassionFlower|RED|[421599287](https://www.inaturalist.org/observations/421599287)|
+---
+
+# Run [20245](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/66fa86b309c7654bf4c568fa9a97392c48b9a80e/checks/51676252498)
+2026-12-25 11:13
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|New weed|**98504**|MothPlant|RED|[421674998](https://www.inaturalist.org/observations/421674998)|
