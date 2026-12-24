@@ -9926,3 +9926,14 @@
 |Weed record updated, Visit record updated|**77994**|WoollyNightshade|RED|[254160049](https://www.inaturalist.org/observations/254160049)|
 |New weed|**98493**|WoollyNightshade|RED|[421544715](https://www.inaturalist.org/observations/421544715)|
 |Visit record updated|**96994**|MadeiraVine|RED|[411248507](https://www.inaturalist.org/observations/411248507)|
+---
+
+# Run [20243](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/c64c2bf25e6a6709383745131886b5349ae14fa8/checks/51555747782)
+2026-12-24 22:29
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|Weed record updated, Visit record added|**98463**|BluePassionFlower|RED|[421384047](https://www.inaturalist.org/observations/421384047)|
+|New weed|**98501**|CathedralBells|RED|[421559330](https://www.inaturalist.org/observations/421559330)|
+|New weed|**98502**|BluePassionFlower|RED|[421599287](https://www.inaturalist.org/observations/421599287)|
+|New weed|**98503**|WoollyNightshade|RED|[421591751](https://www.inaturalist.org/observations/421591751)|
