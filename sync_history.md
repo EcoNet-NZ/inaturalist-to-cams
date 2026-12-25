@@ -9983,3 +9983,11 @@
 |----------|---------|-------|------|--------------|
 |Visit record updated|**98506**|WoollyNightshade|RED|[421732680](https://www.inaturalist.org/observations/421732680)|
 |Visit record updated|**98507**|MothPlant|RED|[421732669](https://www.inaturalist.org/observations/421732669)|
+---
+
+# Run [20249](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/04a8e0037bbc2e17d7a2bc66ce21f55599afa63f/checks/51855704751)
+2026-12-26 11:13
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|New weed|**98509**|CathedralBells|RED|[421809963](https://www.inaturalist.org/observations/421809963)|
