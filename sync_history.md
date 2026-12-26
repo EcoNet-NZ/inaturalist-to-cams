@@ -10034,3 +10034,11 @@
 |----------|---------|-------|------|--------------|
 |Visit record updated|**98541**|OldMansBeard|RED|[421876877](https://www.inaturalist.org/observations/421876877)|
 |New weed|**98547**|BlueMorningGlory|RED|[421882458](https://www.inaturalist.org/observations/421882458)|
+---
+
+# Run [20253](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/2e16826d836abeb480eb517e13df7d40a33f26a7/checks/52004406580)
+2026-12-27 09:30
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|Geolocation updated, Weed record updated, Visit record updated|**98541**|OldMansBeard|RED|[421876877](https://www.inaturalist.org/observations/421876877)|
