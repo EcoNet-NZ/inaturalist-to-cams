@@ -10025,3 +10025,12 @@
 |Visit record updated|**98526**|MothPlant|RED|[421831803](https://www.inaturalist.org/observations/421831803)|
 |Visit record updated|**98527**|MothPlant|RED|[421836902](https://www.inaturalist.org/observations/421836902)|
 |New weed|**98546**|MothPlant|RED|[421859588](https://www.inaturalist.org/observations/421859588)|
+---
+
+# Run [20252](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/8a7459122e84446517f96cb53a8c647b07744d37/checks/51971422340)
+2026-12-27 04:56
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|Visit record updated|**98541**|OldMansBeard|RED|[421876877](https://www.inaturalist.org/observations/421876877)|
+|New weed|**98547**|BlueMorningGlory|RED|[421882458](https://www.inaturalist.org/observations/421882458)|
