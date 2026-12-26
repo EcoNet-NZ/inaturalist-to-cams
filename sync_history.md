@@ -10006,3 +10006,22 @@
 |New weed|**98525**|WoollyNightshade|RED|[421836863](https://www.inaturalist.org/observations/421836863)|
 |New weed|**98526**|MothPlant|RED|[421831803](https://www.inaturalist.org/observations/421831803)|
 |New weed|**98527**|MothPlant|RED|[421836902](https://www.inaturalist.org/observations/421836902)|
+---
+
+# Run [20251](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/3e002604d993bc31cdb5444932d85b82b9810b32/checks/51925999205)
+2026-12-26 22:08
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|New weed|**98540**|OldMansBeard|RED|[421852613](https://www.inaturalist.org/observations/421852613)|
+|New weed|**98541**|OldMansBeard|RED|[421876877](https://www.inaturalist.org/observations/421876877)|
+|New weed|**98542**|OldMansBeard|RED|[421877858](https://www.inaturalist.org/observations/421877858)|
+|Visit record updated|**98509**|CathedralBells|RED|[421809963](https://www.inaturalist.org/observations/421809963)|
+|Visit record updated|**98522**|BananaPassionfruit|RED|[421845898](https://www.inaturalist.org/observations/421845898)|
+|New weed|**98543**|BlueMorningGlory|RED|[421869749](https://www.inaturalist.org/observations/421869749)|
+|New weed|**98544**|BlueMorningGlory|RED|[421871391](https://www.inaturalist.org/observations/421871391)|
+|Visit record updated|**98523**|WoollyNightshade|RED|[421836108](https://www.inaturalist.org/observations/421836108)|
+|New weed|**98545**|WoollyNightshade|RED|[421846177](https://www.inaturalist.org/observations/421846177)|
+|Visit record updated|**98526**|MothPlant|RED|[421831803](https://www.inaturalist.org/observations/421831803)|
+|Visit record updated|**98527**|MothPlant|RED|[421836902](https://www.inaturalist.org/observations/421836902)|
+|New weed|**98546**|MothPlant|RED|[421859588](https://www.inaturalist.org/observations/421859588)|
