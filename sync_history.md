@@ -10042,3 +10042,11 @@
 |Sync Event|Object Id|Species|Status|iNaturalist Id|
 |----------|---------|-------|------|--------------|
 |Geolocation updated, Weed record updated, Visit record updated|**98541**|OldMansBeard|RED|[421876877](https://www.inaturalist.org/observations/421876877)|
+---
+
+# Run [20254](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/1e0166f47f5b7f3d6dbceedef60a67914c76fb59/checks/52029375570)
+2026-12-27 13:09
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|New weed|**98558**|OldMansBeard|RED|[421973470](https://www.inaturalist.org/observations/421973470)|
