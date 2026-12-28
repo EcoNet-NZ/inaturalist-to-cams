@@ -36,6 +36,14 @@ class INatToCamsTranslator:
                 html)
 
         return html
+
+    @staticmethod
+    def truncate_string(value, max_length):
+        if value and len(value) > max_length:
+            if max_length <= 3:
+                return value[:max_length]
+            return value[:max_length - 3] + '...'
+        return value
     
     def translate(self, inat_observation, original_observation):
         geolocation = geometry.Point({'x': inat_observation.location.x,
@@ -102,7 +110,11 @@ class INatToCamsTranslator:
         weed_visit = cams_feature.WeedVisit()
         weed_visit.external_id = str(inat_observation.id)
         weed_visit.external_url = f'https://www.inaturalist.org/observations/{inat_observation.id}'
-        weed_visit.notes = INatToCamsTranslator.sanitiseHTML(inat_observation.description) 
+        notes_max_length = config.cams_schema['Visits_Table']['description']['length']
+        weed_visit.notes = INatToCamsTranslator.truncate_string(
+            INatToCamsTranslator.sanitiseHTML(inat_observation.description),
+            notes_max_length
+        )
         weed_visit.height = inat_observation.height
         weed_visit.area = inat_observation.area
         weed_visit.radius_surveyed = inat_observation.radius_surveyed

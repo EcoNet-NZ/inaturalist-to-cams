@@ -16,7 +16,7 @@
 
 import logging
 from behave import *
-from hamcrest import assert_that, equal_to, close_to
+from hamcrest import assert_that, equal_to, close_to, has_length, ends_with, contains_string, is_not
 from datetime import datetime
 from dateutils import today, yesterday, two_years_ago
 
@@ -137,6 +137,36 @@ def step_impl(context, field, value, index_str='first'):
     index = to_numeric(index_str)
     row = context.connection.visits_row(str(context.observation.id), index)
     assert_that(row[field], equal_to(value))
+
+
+@then(u"the visits record '{field}' has length {expected_length:d}")
+def step_impl(context, field, expected_length):
+    row = context.connection.visits_row(str(context.observation.id), 0)
+    assert_that(row[field], has_length(expected_length))
+
+
+@then(u"the visits record '{field}' ends with '{suffix}'")
+def step_impl(context, field, suffix):
+    row = context.connection.visits_row(str(context.observation.id), 0)
+    assert_that(row[field], ends_with(suffix))
+
+
+@then(u"the visits record '{field}' does not end with '{suffix}'")
+def step_impl(context, field, suffix):
+    row = context.connection.visits_row(str(context.observation.id), 0)
+    assert_that(row[field], is_not(ends_with(suffix)))
+
+
+@then(u"the visits record '{field}' contains '{substring}'")
+def step_impl(context, field, substring):
+    row = context.connection.visits_row(str(context.observation.id), 0)
+    assert_that(row[field], contains_string(substring))
+
+
+@then(u"the visits record '{field}' does not contain '{substring}'")
+def step_impl(context, field, substring):
+    row = context.connection.visits_row(str(context.observation.id), 0)
+    assert_that(row[field], is_not(contains_string(substring)))
 
 
 def to_numeric(index_str):
