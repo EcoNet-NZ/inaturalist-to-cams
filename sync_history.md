@@ -10155,3 +10155,15 @@
 |Weed record updated, Visit record added|**63272**|MothPlant|GREEN|[53415042](https://www.inaturalist.org/observations/53415042)|
 |Weed record updated, Visit record added|**63513**|MothPlant|GREEN|[89739723](https://www.inaturalist.org/observations/89739723)|
 |Weed record updated, Visit record added|**63895**|MothPlant|GREEN|[148229115](https://www.inaturalist.org/observations/148229115)|
+---
+
+# Run [20264](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/35f97dd85e4cf19e2af94a5479ca92114504f5da/checks/52619070786)
+2026-12-30 10:37
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|Visit record updated|**98211**|MothPlant|YELLOW|[420236119](https://www.inaturalist.org/observations/420236119)|
+|Visit record updated|**98626**|MothPlant|RED|[422343906](https://www.inaturalist.org/observations/422343906)|
+|Visit record updated|**98637**|MothPlant|RED|[422347175](https://www.inaturalist.org/observations/422347175)|
+|New weed|**98646**|MothPlant|RED|[422500769](https://www.inaturalist.org/observations/422500769)|
+|New weed|**98647**|MothPlant|RED|[422508857](https://www.inaturalist.org/observations/422508857)|
