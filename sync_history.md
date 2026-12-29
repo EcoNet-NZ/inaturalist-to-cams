@@ -10120,3 +10120,24 @@
 |Weed record updated, Visit record added|**63664**|MothPlant|GREEN|[108416206](https://www.inaturalist.org/observations/108416206)|
 |Weed record updated, Visit record added|**81191**|MothPlant|RED|[264371959](https://www.inaturalist.org/observations/264371959)|
 |New weed|**98626**|MothPlant|RED|[422343906](https://www.inaturalist.org/observations/422343906)|
+---
+
+# Run [20262](https://github.com/EcoNet-NZ/inaturalist-to-cams/commit/2bd2cc76ecc03c3c7bf878618c04d009b30950a1/checks/52452840776)
+2026-12-29 17:59
+
+|Sync Event|Object Id|Species|Status|iNaturalist Id|
+|----------|---------|-------|------|--------------|
+|Visit record updated|**98624**|OldMansBeard|RED|[422332874](https://www.inaturalist.org/observations/422332874)|
+|Visit record updated|**98625**|OldMansBeard|RED|[422332910](https://www.inaturalist.org/observations/422332910)|
+|New weed|**98631**|OldMansBeard|RED|[422354664](https://www.inaturalist.org/observations/422354664)|
+|New weed|**98632**|OldMansBeard|RED|[422355309](https://www.inaturalist.org/observations/422355309)|
+|New weed|**98633**|OldMansBeard|RED|[422355899](https://www.inaturalist.org/observations/422355899)|
+|New weed|**98634**|OldMansBeard|RED|[422357141](https://www.inaturalist.org/observations/422357141)|
+|New weed|**98635**|BlueMorningGlory|RED|[422373774](https://www.inaturalist.org/observations/422373774)|
+|New weed|**98636**|BananaPassionfruit|RED|[422390517](https://www.inaturalist.org/observations/422390517)|
+|New weed|**98637**|MothPlant|RED|[422347175](https://www.inaturalist.org/observations/422347175)|
+|New weed|**98638**|MothPlant|RED|[422367133](https://www.inaturalist.org/observations/422367133)|
+|New weed|**98639**|MothPlant|RED|[422367491](https://www.inaturalist.org/observations/422367491)|
+|New weed|**98640**|MothPlant|RED|[422368071](https://www.inaturalist.org/observations/422368071)|
+|New weed|**98641**|MothPlant|RED|[422368494](https://www.inaturalist.org/observations/422368494)|
+|New weed|**98642**|MothPlant|RED|[422368594](https://www.inaturalist.org/observations/422368594)|
