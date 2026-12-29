@@ -118,6 +118,16 @@ def step_impl(context, value):
     context.observation = observation_factory.ObservationFactory(description=value)
 
 
+@given(u"iNaturalist has a new OMB observation with a description of {length:d} characters")
+def step_impl(context, length):
+    context.observation = observation_factory.ObservationFactory(description='a' * length)
+
+
+@given(u"iNaturalist has a new OMB observation with a description of {length:d} characters followed by '{suffix}'")
+def step_impl(context, length, suffix):
+    context.observation = observation_factory.ObservationFactory(description=('a' * length) + suffix)
+
+
 @given(u"iNaturalist has a new OMB observation with '{field}' set to {value:g}")
 @given(u"iNaturalist has a new OMB observation with '{field}' set to '{value}'")
 @given(u"iNaturalist has a new OMB observation with date '{field}' set to '{value:ti}'")
